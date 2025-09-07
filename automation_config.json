@@ -1,0 +1,42 @@
+{
+  "clip_processing": {
+    "enabled": true,
+    "check_interval_minutes": 30,
+    "max_clips_per_streamer": 50,
+    "min_clip_duration": 15,
+    "max_clip_duration": 60
+  },
+  "posting_schedule": {
+    "enabled": true,
+    "auto_schedule": true,
+    "max_posts_per_day": {
+      "tiktok": 3,
+      "youtube": 2,
+      "instagram": 2
+    }
+  },
+  "account_management": {
+    "auto_create_accounts": false,
+    "check_account_health": true,
+    "health_check_interval_hours": 24
+  },
+  "content_filtering": {
+    "enabled": true,
+    "min_engagement_threshold": 100,
+    "exclude_keywords": [
+      "banned",
+      "suspended",
+      "copyright"
+    ],
+    "require_keywords": [
+      "clip",
+      "highlight",
+      "moment"
+    ]
+  },
+  "notifications": {
+    "enabled": true,
+    "email_alerts": false,
+    "log_level": "INFO"
+  }
+}
